@@ -1,16 +1,20 @@
-## Hi there 👋
+### Hi there, I'm Chris (Shing Solutions) 👋
 
-<!--
-**ShingSolutionS/ShingSolutionS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an ECE nerd building custom battery-powered computers, handheld cyberdecks, and open-source hardware mods—sharing the full teardowns, firmware, macOS Swift apps, schematics, and CAD files here so you can build them too.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📺 Latest Hardware Builds
+
+* **Battery-Powered Touchscreen M6 Mac mini (Internal Stock-Case Mod + Wireless BLE Telemetry):**  
+  👉 [Watch on YouTube](https://youtu.be/GiIQ7bV17IE)
+* **Future-Proof Handheld Mac Mini Cyberdeck (Modular Cartridge + Wired USB Telemetry + Joy-Con Rails):**  
+  👉 [Watch on YouTube](https://youtu.be/NgJWuodh8H4)
+* **Making the M4 Mac Mini TRULY Portable (Mac Nano):**  
+  👉 [Watch on YouTube](https://youtu.be/AoqGIv7iHx0)
+
+---
+
+### 🔗 Connect
+* **YouTube:** [Shing Solutions](https://youtube.com/@ShingSolutions)
+* **Instagram:** [@shing_solutions](https://instagram.com/shing_solutions)
