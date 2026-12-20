@@ -6,12 +6,9 @@ I'm an ECE nerd building custom battery-powered computers, handheld cyberdecks, 
 
 ### 📺 Latest Hardware Builds
 
-* **Battery-Powered Touchscreen M6 Mac mini (Internal Stock-Case Mod + Wireless BLE Telemetry):**  
-  👉 [Watch on YouTube](https://youtu.be/GiIQ7bV17IE)
-* **Future-Proof Handheld Mac Mini Cyberdeck (Modular Cartridge + Wired USB Telemetry + Joy-Con Rails):**  
-  👉 [Watch on YouTube](https://youtu.be/NgJWuodh8H4)
-* **Making the M4 Mac Mini TRULY Portable (Mac Nano):**  
-  👉 [Watch on YouTube](https://youtu.be/AoqGIv7iHx0)
+| Battery-Powered Touchscreen M6 Mac mini | Future-Proof Handheld Mac Mini Cyberdeck | Making the M4 Mac Mini TRULY Portable |
+| :---: | :---: | :---: |
+| [![M6 Mac mini Mod](https://i.ytimg.com/vi/GiIQ7bV17IE/maxresdefault.jpg)](https://youtu.be/GiIQ7bV17IE) | [![Handheld Cyberdeck](https://i.ytimg.com/vi/NgJWuodh8H4/maxresdefault.jpg)](https://youtu.be/NgJWuodh8H4) | [![Mac Nano](https://i.ytimg.com/vi/AoqGIv7iHx0/maxresdefault.jpg)](https://youtu.be/AoqGIv7iHx0) |
 
 ---
 
